@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <!-- Profile Section -->
+            <div class="profile-section">
+                <div class="profile-avatar"></div>
+                <span class="profile-text">Profile</span>
+            </div>
+
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab active" id="friends-tab">Friends</button>
+                <button class="tab" id="groups-tab">Groups</button>
+            </div>
+
+            <!-- Search -->
+            <div class="search-container">
+                <input type="text" placeholder="search friend" class="search-input">
+                <span class="search-icon">🔍</span>
+            </div>
+
+            <!-- Friends List -->
+            <div class="friends-list" id="friends-list">
+                <div class="friend-item active" data-friend="Friend 1">
+                    <div class="friend-avatar"></div>
+                    <span class="friend-name">Friend 1</span>
+                </div>
+                <div class="friend-item" data-friend="Friend 2">
+                    <div class="friend-avatar"></div>
+                    <span class="friend-name">Friend 2</span>
+                </div>
+                <div class="friend-item" data-friend="Friend 3">
+                    <div class="friend-avatar"></div>
+                    <span class="friend-name">Friend 3</span>
+                </div>
+                <div class="friend-item" data-friend="Friend 4">
+                    <div class="friend-avatar"></div>
+                    <span class="friend-name">Friend 4</span>
+                </div>
+                <div class="friend-item" data-friend="Friend 5">
+                    <div class="friend-avatar"></div>
+                    <span class="friend-name">Friend 5</span>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="action-btn">Find Friend</button>
+                <button class="action-btn">Find Group</button>
+                <button class="action-btn">Create Group</button>
+            </div>
+
+            <!-- Settings -->
+            <div class="settings">
+                <div class="settings-icon">⚙️</div>
+                <span>Settings</span>
+            </div>
+        </div>
+
+        <!-- Chat Area -->
+        <div class="chat-area">
+            <!-- Chat Header -->
+            <div class="chat-header">
+                <div class="chat-user-info">
+                    <div class="chat-user-avatar"></div>
+                    <div class="chat-user-details">
+                        <span class="chat-user-name" id="current-chat">Friend 1</span>
+                        <span class="chat-user-status">online</span>
+                    </div>
+                </div>
+                <div class="chat-actions">
+                    <button class="chat-action-btn">📞</button>
+                    <button class="chat-action-btn">📹</button>
+                    <button class="chat-action-btn">⋮</button>
+                </div>
+            </div>
+
+            <!-- Messages Container -->
+            <div class="messages-container" id="messages-container">
+                <!-- Messages will be populated here -->
+            </div>
+
+            <!-- Message Input -->
+            <div class="message-input-container">
+                <input type="text" placeholder="Type Something..." class="message-input" id="message-input">
+                <button class="attachment-btn">📎</button>
+                <button class="send-btn" id="send-btn">✈️</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
